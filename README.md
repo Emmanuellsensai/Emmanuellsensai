@@ -60,6 +60,13 @@ I'm the Founder and Director of [KOLAPPTECH LTD](https://kolapp.tech), the compa
 
 </div>
 
+<a href="https://gitscore.live/Emmanuellsensai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Emmanuellsensai?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/Emmanuellsensai?style=card" alt="GitScore for Emmanuellsensai" />
+  </picture>
+</a>
+
 ## Get in touch
 
 Email [team@kolapp.tech](mailto:team@kolapp.tech) · [LinkedIn](https://linkedin.com/in/usang-emmanuel-054b053a1/) · [X](https://x.com/emmanuellsensai)
